@@ -3,16 +3,16 @@
 <rect x="1" y="1" width="898" height="228" rx="13" fill="none" stroke="#252536"/>
 <text x="28" y="42" fill="#FF2E88" font-family="monospace" font-size="19" font-weight="700">LANGUAGE MATRIX // TOP 6</text>
 <path d="M28 58 H872" stroke="#00E5FF" opacity=".65"/>
-<rect x="28.00" y="78" width="180.43" height="12" rx="3" fill="#00E5FF"/>
-<rect x="208.43" y="78" width="122.35" height="12" rx="3" fill="#FF2E88"/>
-<rect x="330.78" y="78" width="111.70" height="12" rx="3" fill="#B6FF00"/>
-<rect x="442.48" y="78" width="97.24" height="12" rx="3" fill="#A855F7"/>
-<rect x="539.72" y="78" width="94.14" height="12" rx="3" fill="#FF6B35"/>
-<rect x="633.86" y="78" width="65.74" height="12" rx="3" fill="#FFE45E"/>
-<circle cx="33" cy="120" r="5" fill="#00E5FF"/><text x="48" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">HTML</text><text x="428" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">21.4%</text>
-<circle cx="470" cy="120" r="5" fill="#FF2E88"/><text x="485" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">Dart</text><text x="865" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">14.5%</text>
-<circle cx="33" cy="156" r="5" fill="#B6FF00"/><text x="48" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">JavaScript</text><text x="428" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">13.2%</text>
-<circle cx="470" cy="156" r="5" fill="#A855F7"/><text x="485" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">TypeScript</text><text x="865" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">11.5%</text>
-<circle cx="33" cy="192" r="5" fill="#FF6B35"/><text x="48" y="197" fill="#F4F0FF" font-family="monospace" font-size="14">SCSS</text><text x="428" y="197" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">11.2%</text>
-<circle cx="470" cy="192" r="5" fill="#FFE45E"/><text x="485" y="197" fill="#F4F0FF" font-family="monospace" font-size="14">Python</text><text x="865" y="197" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">7.8%</text>
+<rect x="28.00" y="78" width="176.30" height="12" rx="3" fill="#00E5FF"/>
+<rect x="204.30" y="78" width="119.55" height="12" rx="3" fill="#FF2E88"/>
+<rect x="323.85" y="78" width="114.93" height="12" rx="3" fill="#B6FF00"/>
+<rect x="438.79" y="78" width="107.38" height="12" rx="3" fill="#A855F7"/>
+<rect x="546.16" y="78" width="91.99" height="12" rx="3" fill="#FF6B35"/>
+<rect x="638.15" y="78" width="64.24" height="12" rx="3" fill="#FFE45E"/>
+<circle cx="33" cy="120" r="5" fill="#00E5FF"/><text x="48" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">HTML</text><text x="428" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">20.9%</text>
+<circle cx="470" cy="120" r="5" fill="#FF2E88"/><text x="485" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">Dart</text><text x="865" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">14.2%</text>
+<circle cx="33" cy="156" r="5" fill="#B6FF00"/><text x="48" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">JavaScript</text><text x="428" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">13.6%</text>
+<circle cx="470" cy="156" r="5" fill="#A855F7"/><text x="485" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">TypeScript</text><text x="865" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">12.7%</text>
+<circle cx="33" cy="192" r="5" fill="#FF6B35"/><text x="48" y="197" fill="#F4F0FF" font-family="monospace" font-size="14">SCSS</text><text x="428" y="197" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">10.9%</text>
+<circle cx="470" cy="192" r="5" fill="#FFE45E"/><text x="485" y="197" fill="#F4F0FF" font-family="monospace" font-size="14">Python</text><text x="865" y="197" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">7.6%</text>
 </svg>
