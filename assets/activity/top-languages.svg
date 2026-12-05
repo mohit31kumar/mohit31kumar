@@ -3,16 +3,16 @@
 <rect x="1" y="1" width="898" height="228" rx="13" fill="none" stroke="#252536"/>
 <text x="28" y="42" fill="#FF2E88" font-family="monospace" font-size="19" font-weight="700">LANGUAGE MATRIX // TOP 6</text>
 <path d="M28 58 H872" stroke="#00E5FF" opacity=".65"/>
-<rect x="28.00" y="78" width="168.92" height="12" rx="3" fill="#00E5FF"/>
-<rect x="196.92" y="78" width="141.21" height="12" rx="3" fill="#FF2E88"/>
-<rect x="338.13" y="78" width="114.55" height="12" rx="3" fill="#B6FF00"/>
-<rect x="452.67" y="78" width="108.55" height="12" rx="3" fill="#A855F7"/>
-<rect x="561.22" y="78" width="88.13" height="12" rx="3" fill="#FF6B35"/>
-<rect x="649.36" y="78" width="61.55" height="12" rx="3" fill="#FFE45E"/>
+<rect x="28.00" y="78" width="168.66" height="12" rx="3" fill="#00E5FF"/>
+<rect x="196.66" y="78" width="142.50" height="12" rx="3" fill="#FF2E88"/>
+<rect x="339.15" y="78" width="114.31" height="12" rx="3" fill="#B6FF00"/>
+<rect x="453.46" y="78" width="108.35" height="12" rx="3" fill="#A855F7"/>
+<rect x="561.81" y="78" width="87.95" height="12" rx="3" fill="#FF6B35"/>
+<rect x="649.76" y="78" width="61.42" height="12" rx="3" fill="#FFE45E"/>
 <circle cx="33" cy="120" r="5" fill="#00E5FF"/><text x="48" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">HTML</text><text x="428" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">20.0%</text>
-<circle cx="470" cy="120" r="5" fill="#FF2E88"/><text x="485" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">TypeScript</text><text x="865" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">16.7%</text>
-<circle cx="33" cy="156" r="5" fill="#B6FF00"/><text x="48" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">Dart</text><text x="428" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">13.6%</text>
-<circle cx="470" cy="156" r="5" fill="#A855F7"/><text x="485" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">JavaScript</text><text x="865" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">12.9%</text>
+<circle cx="470" cy="120" r="5" fill="#FF2E88"/><text x="485" y="125" fill="#F4F0FF" font-family="monospace" font-size="14">TypeScript</text><text x="865" y="125" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">16.9%</text>
+<circle cx="33" cy="156" r="5" fill="#B6FF00"/><text x="48" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">Dart</text><text x="428" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">13.5%</text>
+<circle cx="470" cy="156" r="5" fill="#A855F7"/><text x="485" y="161" fill="#F4F0FF" font-family="monospace" font-size="14">JavaScript</text><text x="865" y="161" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">12.8%</text>
 <circle cx="33" cy="192" r="5" fill="#FF6B35"/><text x="48" y="197" fill="#F4F0FF" font-family="monospace" font-size="14">SCSS</text><text x="428" y="197" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">10.4%</text>
 <circle cx="470" cy="192" r="5" fill="#FFE45E"/><text x="485" y="197" fill="#F4F0FF" font-family="monospace" font-size="14">Python</text><text x="865" y="197" text-anchor="end" fill="#B6FF00" font-family="monospace" font-size="14">7.3%</text>
 </svg>
